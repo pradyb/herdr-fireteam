@@ -12,6 +12,12 @@
         "id": "side"
       }
     },
+    "ctrl-shift-f": {
+      "command": "layout.toggle",
+      "args": {
+        "id": "intel"
+      }
+    },
     "ctrl-shift-m": "fireteam.map",
     "ctrl-shift-d": "fireteam.debrief",
     "ctrl-shift-o": "fireteam.loadout"

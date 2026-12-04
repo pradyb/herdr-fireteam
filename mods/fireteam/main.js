@@ -31,7 +31,7 @@ class Foot {
         .child(txt("MAP", 11, P.accent, 800)))
       .child(h_flex().id("debrief-btn").px(8).h(18).items_center().border_1().border_color(P.line).cursor_pointer().on_mouse_down("left", stop).on_click(openDebrief)
         .child(txt("DEBRIEF", 11, P.dim, 800)))
-      .child(txt("CTRL+SHIFT+M MAP · CTRL+SHIFT+D DEBRIEF · CTRL+SHIFT+B SQUAD · CTRL+SHIFT+J RADAR · CLICK A DIAMOND, BLIP OR OPERATOR TO JUMP", 11, P.dim, 700).flex_1().min_w(0).truncate())
+      .child(txt("CTRL+SHIFT+M MAP · CTRL+SHIFT+D DEBRIEF · CTRL+SHIFT+B SQUAD · CTRL+SHIFT+J RADAR · CTRL+SHIFT+F FILES · CLICK A DIAMOND, BLIP OR OPERATOR TO JUMP", 11, P.dim, 700).flex_1().min_w(0).truncate())
       .child(h_flex().id("sfx-btn").px(8).h(18).items_center().border_1().border_color(P.line).cursor_pointer().on_mouse_down("left", stop)
         .on_click(() => setShared("fireteam.mute", !S("fireteam.mute"))).child(txt(S("fireteam.mute") ? "SFX OFF" : "SFX ON", 11, S("fireteam.mute") ? P.dim : P.accent, 800)))
       .child(txt(`CAMO ${P.name}`, 11, P.dim, 800))
