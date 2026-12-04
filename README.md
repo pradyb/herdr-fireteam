@@ -65,9 +65,12 @@ herdr-app do layout.switch '{"name":"Fireteam"}'
 ```
 
 Then merge `mods/fireteam/KEYS.json` into your `keys.json`: `ctrl-shift-m` map, `ctrl-shift-d` debrief, `ctrl-shift-o` loadout,
-`ctrl-shift-b` squad column, `ctrl-shift-j` radar column. Run `tools/install.sh` again after a `git pull`.
+`ctrl-shift-b` squad column, `ctrl-shift-j` radar column, `ctrl-shift-f` Files and Changes. Run `tools/install.sh` again after a `git pull`.
 It installs real files, not symlinks: Herdr hot-reloads mods and loads images only from real files in its home.
 Back to your own layout any time with `ctrl-shift-l`; `ctrl-alt-shift-escape` resets to the default layout.
+
+Herdr's Files and Changes panels are off in Fireteam. Turn on either or both under Settings › Look › Files and
+Changes (herdr-app 0.1.19 or newer), or leave that Off and press `ctrl-shift-f` to show and hide both. Switching to Fireteam does not change the panels of your other layouts.
 
 ### Live events (optional: Claude Code, Codex, Gemini CLI)
 

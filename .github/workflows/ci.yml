@@ -32,7 +32,7 @@ jobs:
           import json, os
           def walk(n):
               m = (n.get("content") or {}).get("mod")
-              if m: assert os.path.isdir(f"mods/{m}"), m
+              if m and m not in ("files", "changes"): assert os.path.isdir(f"mods/{m}"), m  # those two ship with Herdr
               for c in n.get("children", []): walk(c)
           walk(json.load(open("layouts/Fireteam.json"))); print("layout ok")
           PY

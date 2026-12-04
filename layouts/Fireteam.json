@@ -1,6 +1,25 @@
 {
   "id": "root",
   "type": "column",
+  "options": {
+    "intel": {
+      "kind": "choice",
+      "label": "Files and Changes",
+      "description": "Show Herdr's Files and Changes beside the panes.",
+      "default": "off",
+      "choices": [
+        { "value": "off", "label": "Off" },
+        { "value": "files", "label": "Files" },
+        { "value": "changes", "label": "Changes" },
+        { "value": "both", "label": "Both" }
+      ],
+      "set": {
+        "files": { "intel": { "hidden": false }, "changes": { "hidden": true } },
+        "changes": { "intel": { "hidden": false }, "files": { "hidden": true } },
+        "both": { "intel": { "hidden": false } }
+      }
+    }
+  },
   "titlebar": "none",
   "traffic_lights": [
     16,
@@ -104,6 +123,25 @@
               "edge": "top",
               "align": "center"
             }
+          ]
+        },
+        {
+          "id": "intel",
+          "type": "column",
+          "hidden": true,
+          "size": {
+            "px": 320
+          },
+          "min": 260,
+          "max": 640,
+          "gap": 8,
+          "padding": [
+            8,
+            0
+          ],
+          "children": [
+            { "id": "files", "type": "block", "border": { "width": 1, "color": "#ffffff1c" }, "content": { "mod": "files", "props": { "bare": true } } },
+            { "id": "changes", "type": "block", "border": { "width": 1, "color": "#ffffff1c" }, "content": { "mod": "changes", "props": { "bare": true } } }
           ]
         },
         {

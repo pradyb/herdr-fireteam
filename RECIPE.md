@@ -65,7 +65,7 @@ Status colours in MODERN: working `#63d06a`, blocked `#ff4a3d`, done `#f2c230`, 
   `space.select {id}`; contract row/pin → `space.select` then `tab.select {id}`; `+ CONTRACT` `tab.new`; `+ OPERATION`
   `space.new`; pane header buttons `pane.split`/`pane.zoom`/`pane.close {pane}`; MAP / `ctrl-shift-m`, DEBRIEF / `ctrl-shift-d` and
   gear / LOADOUT / `ctrl-shift-o` open dialogs; swatches set the pack; `SFX` toggles mute.
-- **Keys** (`layout:Fireteam` in `mods/fireteam/KEYS.json`): `ctrl-shift-b` / `ctrl-shift-j` `layout.toggle` the `squad`
+- **Keys** (`layout:Fireteam` in `mods/fireteam/KEYS.json`): `ctrl-shift-f` `layout.toggle`s `intel`; `ctrl-shift-b` / `ctrl-shift-j` `layout.toggle` the `squad`
   / `side` blocks; `ctrl-shift-m` `fireteam.map`; `ctrl-shift-d` `fireteam.debrief`; `ctrl-shift-o` `fireteam.loadout`.
 - **Sounds** (`mods/fireteam/sounds/*.mp3`, synthesised by `tools/make_sounds.py`): hit (rate-limited to one per 350ms),
   kill, dmg, ready (a streak became ready), info. Muted by shared `fireteam.mute`.
@@ -75,7 +75,8 @@ Status colours in MODERN: working `#63d06a`, blocked `#ff4a3d`, done `#f2c230`, 
 
 - **Layout** `layouts/Fireteam.json`: root column (`theme` Fireteam, `terminal_padding` [10,8]) of `top` (block, 52px,
   `window_drag`), `bourg` (row, gap 0: `squad` block 292px, `main` block with `content: {tab: "active", pane: {...}}`,
-  `side` block 262px) and `foot` (block, 26px). The `main` pane frame has a header block (mod `fireteam`, `role: pane`,
+  `side` block 262px) and `foot` (block, 26px). Between `main` and `side` sits `intel` (column, 320px, hidden) holding
+  Herdr's shipped `files` and `changes` mods (`bare`); the root `options.intel` choice (Off/Files/Changes/Both) unhides them. The `main` pane frame has a header block (mod `fireteam`, `role: pane`,
   26px, always) and a `floating` popup (`role: popup`, edge top, align center). Every other block is `{mod: "fireteam", props: {role}}`.
 - **Mod** `mods/fireteam/` (one mod, roles by `props.role`): `top.js`, `squad.js`, `side.js` (radar, feed, streaks, card, and
   the one copy that polls and writes shared state), `pane.js`, `popup.js`, `map.js` and `loadout.js` (both opened with

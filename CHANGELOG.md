@@ -7,6 +7,10 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 
 ## [Unreleased]
 
+### Added
+- Settings › Look › Files and Changes: show Herdr's Files, Changes or both beside the panes (off by default; needs herdr-app 0.1.19)
+- `ctrl-shift-f` shows and hides Files and Changes while that setting is Off (merge the new line of `KEYS.json` into your `keys.json`)
+
 ## [0.6.0]
 
 ### Added
